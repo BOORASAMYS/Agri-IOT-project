@@ -780,4 +780,3 @@ const AgricultureDashboard = ({ controlValues = {} }) => {
 };
 
 export default AgricultureDashboard;
-
